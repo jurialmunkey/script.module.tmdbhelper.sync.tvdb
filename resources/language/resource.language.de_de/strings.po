@@ -21,6 +21,14 @@ msgctxt "#32000"
 msgid "TVDb API"
 msgstr "TVDb-API"
 
+msgctxt "#32001"
+msgid "API key"
+msgstr "API-Schlüssel"
+
+msgctxt "#32002"
+msgid "Optional personal API key. Leave empty to use the bundled TVDb key."
+msgstr "Optionaler, persönlicher API-Schlüssel. Leer lassen, um den mitgelieferten TVDb-Schlüssel zu verwenden."
+
 msgctxt "#32460"
 msgid "Awards"
 msgstr "Auszeichnungen"
